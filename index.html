@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balochistan Tours - Explore the Land of Majesty</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for the Inter font and smooth scrolling */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f7f9fb; /* Light background for contrast */
+        }
+        .hero-bg {
+            /* Using colors reflecting the deep blue of the Makran Coast and the gold/brown of the mountains */
+            background-image: url('https://placehold.co/1920x1080/0d47a1/ffffff?text=Makran+Coastal+Highway+View');
+            background-size: cover;
+            background-position: center;
+        }
+        /* Custom glow effect for the main button */
+        .cta-glow {
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(236, 253, 245, 0.6);
+        }
+        .cta-glow:hover {
+            box-shadow: 0 0 25px rgba(236, 253, 245, 1);
+            transform: translateY(-2px);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#0e7490', /* Dark Teal/Deep Blue (Coast/Sky) */
+                        'secondary': '#14b8a6', /* Medium Teal (Water/Vibrancy) */
+                        'accent': '#facc15', /* Yellow/Gold Accent (Desert/Sand) */
+                        'bg-light': '#f7f9fb',
+                    }
+                }
+            }
+        }
+
+        // Simple smooth scroll function for navigation
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Brand -->
+                <a href="#" class="text-2xl font-bold text-primary tracking-tight">
+                    Balochistan <span class="text-accent">Tours</span>
+                </a>
+                
+                <!-- Desktop Navigation Links -->
+                <div class="hidden md:flex space-x-6">
+                    <button onclick="scrollToSection('destinations')" class="text-gray-600 hover:text-primary transition duration-150 font-medium">Landmarks</button>
+                    <button onclick="scrollToSection('features')" class="text-gray-600 hover:text-primary transition duration-150 font-medium">Why Us</button>
+                    <button onclick="scrollToSection('testimonials')" class="text-gray-600 hover:text-primary transition duration-150 font-medium">Reviews</button>
+                    <button onclick="scrollToSection('contact')" class="text-white bg-secondary hover:bg-primary px-4 py-1 rounded-full font-medium transition duration-150 shadow-md">Book Adventure</button>
+                </div>
+
+                <!-- Mobile Menu Button (Hamburger) - Not fully implemented for simplicity, but reserved -->
+                <div class="md:hidden">
+                    <button class="text-gray-600 hover:text-primary focus:outline-none">
+                        <!-- Simple hamburger icon (SVG for aesthetic) -->
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg relative h-[80vh] flex items-center justify-center text-white p-4">
+        <div class="absolute inset-0 bg-primary opacity-60"></div> <!-- Dark Overlay -->
+        <div class="relative max-w-4xl text-center z-10">
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight tracking-tight shadow-text">
+                Explore the Majesty of <span class="text-accent">Balochistan</span>
+            </h1>
+            <p class="text-xl sm:text-2xl font-light mb-8 opacity-90">
+                Discover ancient history, rugged coastlines, and a rich, unparalleled culture.
+            </p>
+            <button onclick="scrollToSection('destinations')"
+                class="cta-glow bg-secondary text-primary font-bold py-3 px-8 rounded-full text-lg shadow-xl hover:bg-white hover:text-primary transition duration-300 transform">
+                View Tour Packages
+            </button>
+        </div>
+    </header>
+
+    <!-- Featured Destinations Section -->
+    <section id="destinations" class="py-16 md:py-24 bg-bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-primary mb-4">Iconic Balochistan Landmarks</h2>
+            <p class="text-xl text-gray-600 mb-12">Adventures across the coastal, mountain, and desert regions.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1: Hingol National Park -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Hingol+Park" 
+                         onerror="this.onerror=null; this.src='data:image/jpeg;base64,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';"
+                         alt="Princess of Hope mud volcano" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-primary mb-2">Hingol National Park</h3>
+                        <p class="text-gray-600">See the iconic Princess of Hope formation and the unique geological wonders of the mud volcanoes.</p>
+                        <a href="#" class="mt-4 inline-block text-secondary hover:text-primary font-medium transition duration-150">Explore Hikes &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Kund Malir Beach -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/14b8a6/ffffff?text=Kund+Malir+Coast" 
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/14b8a6/ffffff?text=Coastal+Views';"
+                         alt="Kund Malir Beach on the Makran Coastal Highway" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-primary mb-2">Makran Coastal Drive</h3>
+                        <p class="text-gray-600">Travel along one of the world's most scenic roads, culminating in the pristine, isolated Kund Malir Beach.</p>
+                        <a href="#" class="mt-4 inline-block text-secondary hover:text-primary font-medium transition duration-150">Plan Road Trip &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Ziarat Residency -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-primary/30 transition duration-300 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/facc15/0e7490?text=Ziarat+Residency" 
+                         onerror="this.onerror=null; this.src='https://placehold.co/600x400/facc15/0e7490?text=Historical+Site';"
+                         alt="Historic Ziarat Residency surrounded by juniper forests" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-semibold text-primary mb-2">Historical Ziarat</h3>
+                        <p class="text-gray-600">Visit the Quaid-e-Azam Residency among the world's oldest and largest juniper forests.</p>
+                        <a href="#" class="mt-4 inline-block text-secondary hover:text-primary font-medium transition duration-150">Book Mountain Tour &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us / Features Section -->
+    <section id="features" class="py-16 md:py-24 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-4">Why Choose Balochistan Tours?</h2>
+            <p class="text-xl mb-12 opacity-80">We are local experts dedicated to safety and authentic exploration.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Feature 1 -->
+                <div class="p-6 rounded-xl bg-primary/80 shadow-lg border border-secondary transition duration-300 hover:bg-primary/95">
+                    <svg class="w-12 h-12 mx-auto text-accent mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944c-1.288 0-2.502.247-3.601.621-1.102.375-2.127.872-3.072 1.488A12 12 0 002.944 12c.374 1.099.621 2.313.621 3.602 0 1.288-.247 2.502-.621 3.601-1.102.375-2.127.872-3.072 1.488A12 12 0 0021.056 12c-.374-1.099-.621-2.313-.621-3.602 0-1.288.247-2.502.621-3.601 1.102-.375 2.127-.872 3.072-1.488A12 12 0 0021.056 12z"></path></svg>
+                    <h3 class="text-xl font-semibold mb-2">Certified Safety Guides</h3>
+                    <p class="text-sm opacity-70">Experienced local drivers and certified security personnel for all remote journeys.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-6 rounded-xl bg-primary/80 shadow-lg border border-secondary transition duration-300 hover:bg-primary/95">
+                    <svg class="w-12 h-12 mx-auto text-accent mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-5a2 2 0 00-2-2h-3M16 4v2a2 2 0 002 2h2M12 21V9m0 0V3m0 6l-3-3m3 3l3-3m-3 3v6m0-6h6m-6 0H6m6 0l-3-3m3 3l3-3"></path></svg>
+                    <h3 class="text-xl font-semibold mb-2">Deep Cultural Immersion</h3>
+                    <p class="text-sm opacity-70">Connect with local traditions, music, and authentic Balochi cuisine.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-6 rounded-xl bg-primary/80 shadow-lg border border-secondary transition duration-300 hover:bg-primary/95">
+                    <svg class="w-12 h-12 mx-auto text-accent mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6m3-3h12m0 0v-6a2 2 0 00-2-2h-3a2 2 0 00-2 2v6m0-10a2 2 0 012-2h.01M10 4a2 2 0 012-2h.01M16 4a2 2 0 012-2h.01"></path></svg>
+                    <h3 class="text-xl font-semibold mb-2">Comfortable Logistics</h3>
+                    <p class="text-sm opacity-70">We handle all permits, accommodations (from hotels to campsites), and transportation.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="p-6 rounded-xl bg-primary/80 shadow-lg border border-secondary transition duration-300 hover:bg-primary/95">
+                    <svg class="w-12 h-12 mx-auto text-accent mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8V3m0 18v-3"></path></svg>
+                    <h3 class="text-xl font-semibold mb-2">Adventure Focused Packages</h3>
+                    <p class="text-sm opacity-70">Specializing in multi-day expeditions to coastal, desert, and high-altitude locations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 md:py-24 bg-bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-primary mb-4">Traveler Reviews</h2>
+            <p class="text-xl text-gray-600 mb-12">Hear from those who have explored Balochistan's rugged beauty with us.</p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-secondary">
+                    <p class="text-lg italic text-gray-700 mb-6">"Balochistan Tours provided an exceptionally professional experience. The guides were knowledgeable about the history, and the Makran Coastal Highway drive was unforgettable."</p>
+                    <div class="font-semibold text-primary">— Ali Khan, Karachi</div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-secondary">
+                    <p class="text-lg italic text-gray-700 mb-6">"Visiting the mud volcanoes in Hingol was a bucket-list moment. I felt completely safe and supported throughout the remote parts of the journey. Highly recommend."</p>
+                    <div class="font-semibold text-primary">— Fatima B., Islamabad</div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-xl border-t-4 border-secondary">
+                    <p class="text-lg italic text-gray-700 mb-6">"The best part was the local connections! We got to experience authentic Balochi hospitality and cuisine that you simply can't find on standard tours."</p>
+                    <div class="font-semibold text-primary">— David L., Manchester</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Contact Banner -->
+    <section id="contact" class="bg-secondary py-16">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-4xl font-extrabold text-white mb-4">Ready for the Adventure of a Lifetime?</h2>
+            <p class="text-xl text-white opacity-90 mb-8">Our tours are filling up quickly. Request your detailed itinerary today.</p>
+            <a href="#" class="bg-primary text-white font-bold py-3 px-10 rounded-full text-lg shadow-2xl hover:bg-primary/90 transition duration-300 transform hover:scale-105">
+                Get a Quote &rarr;
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Col 1: Brand -->
+                <div>
+                    <h4 class="text-2xl font-bold text-secondary mb-4">Balochistan Tours</h4>
+                    <p class="text-sm text-gray-400">Your trusted partner for historical and adventurous tours in Balochistan.</p>
+                </div>
+                <!-- Col 2: Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Our Mission</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Permit Information</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Safety Policy</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Support -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Contact Quetta Office</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Booking FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-150">Emergency Line</a></li>
+                    </ul>
+                </div>
+                <!-- Col 4: Social -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Follow Our Journeys</h4>
+                    <div class="flex space-x-4">
+                        <!-- Mock Social Icons -->
+                        <a href="#" class="text-gray-400 hover:text-secondary transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-secondary transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.772 1.666 4.975 4.918.062 1.267.074 1.647.074 4.849 0 3.204-.012 3.584-.07 4.85-5.073.232-10.057 0-14.99 0-3.252-.148-4.772-1.666-4.975-4.918-.062-1.267-.074-1.647-.074-4.849 0-3.204.012-3.584.07-4.85.203-3.252 1.723-4.772 4.975-4.918 1.267-.06 1.647-.07 4.85-.07zm-5.75 3.333a1.583 1.583 0 100 3.166 1.583 1.583 0 000-3.166zm-1.583 4.75a6.333 6.333 0 100 12.666 6.333 6.333 0 000-12.666z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm text-gray-500">
+                &copy; 2025 Balochistan Tours. All rights reserved. Quetta, Pakistan.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
